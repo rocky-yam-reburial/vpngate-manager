@@ -1,22 +1,5 @@
-从截图看，格式错乱是由两个具体原因导致的：
 
-1. **代码块没有闭合（缺少 ```）**：部署命令的代码块开头写了 ```，但结尾漏掉了闭合的三个反引号，导致下面的说明文字、“🎮 控制面板功能指南”标题、甚至 `vpngate` 命令全被吞进了同一个灰色代码框里。
-
-
-2. **命令里混入了 Markdown 超链接语法**：命令中的链接被写成了 `[url](url)` 格式，不仅页面看起来怪异，而且复制到终端运行时会报 `unexpected "("` 语法错误。
-
-
-
----
-
-### 彻底修复步骤
-
-1. 打开 GitHub 仓库，点击 `README.md` 右侧的 **铅笔图标（Edit this file）**。
-2. 按 **Ctrl + A**（Mac 上为 **Cmd + A**）全选当前内容，按 **Delete/Backspace** 全部清空。
-3. 完整复制下方代码框中的纯净 Markdown 文本并粘贴进去：
-
-```markdown
-# VPNGate Supernode Manager 🛡️ (v1.0 最终版)
+###  VPNGate Supernode Manager 🛡️ (v1.0 最终版)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python: 3.x](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
